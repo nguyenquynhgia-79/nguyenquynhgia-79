@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [What was your win this week!?](https://dev.to/devteam/what-was-your-win-this-week-h3d)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5559)
 - [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-cab)
-- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5hda)
 <!-- END_SECTION:blog -->
 
 ---
