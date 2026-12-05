@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [Congrats to November's MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e)
+- [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-2j2k)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5gfg)
-- [What was your win this week!?](https://dev.to/devteam/what-was-your-win-this-week-h3d)
-- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5559)
 <!-- END_SECTION:blog -->
 
 ---
