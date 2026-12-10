@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
-- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-540d)
-- [Congrats to November's MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e)
-- [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-2j2k)
+- [Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners](https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4)
+- [Welcome Thread - v405](https://dev.to/devteam/welcome-thread-v405-5dmj)
+- [Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners](https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j)
 <!-- END_SECTION:blog -->
 
 ---
