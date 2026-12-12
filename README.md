@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [What was your win this week??](https://dev.to/devteam/what-was-your-win-this-week-l95)
 - [Congrats to the Presage SmartSpectra SDK Challenge Winners!](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b)
 - [Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners](https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4)
-- [Welcome Thread - v405](https://dev.to/devteam/welcome-thread-v405-5dmj)
 <!-- END_SECTION:blog -->
 
 ---
