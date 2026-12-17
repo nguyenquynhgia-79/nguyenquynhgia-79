@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!](https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c)
+- [Welcome Thread - v406](https://dev.to/devteam/welcome-thread-v406-4a3b)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91)
-- [What was your win this week??](https://dev.to/devteam/what-was-your-win-this-week-l95)
-- [Congrats to the Presage SmartSpectra SDK Challenge Winners!](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b)
 <!-- END_SECTION:blog -->
 
 ---
