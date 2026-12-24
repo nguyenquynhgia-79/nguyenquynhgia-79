@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [Welcome Thread - v407](https://dev.to/devteam/welcome-thread-v407-473i)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57)
 - [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-4nn1)
-- [Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!](https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c)
 <!-- END_SECTION:blog -->
 
 ---
