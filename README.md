@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉](https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3)
+- [Welcome Thread - v408](https://dev.to/devteam/welcome-thread-v408-4bk1)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45)
-- [What was your win this week!?](https://dev.to/devteam/what-was-your-win-this-week-550e)
-- [Welcome Thread - v407](https://dev.to/devteam/welcome-thread-v407-473i)
 <!-- END_SECTION:blog -->
 
 ---
