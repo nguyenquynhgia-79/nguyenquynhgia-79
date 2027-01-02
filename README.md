@@ -57,9 +57,9 @@
 ### ✍️ Bài Viết Mới Nhất
 
 <!-- START_SECTION:blog -->
+- [Congrats to December's MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in)
+- [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-27e)
 - [Our 10th Year, and a New Home: DEV's 2026 in Review 🎉](https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb)
-- [Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉](https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3)
-- [Welcome Thread - v408](https://dev.to/devteam/welcome-thread-v408-4bk1)
 <!-- END_SECTION:blog -->
 
 ---
